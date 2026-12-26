@@ -8,7 +8,7 @@ This project is an ongoing embedded systems development exercise and will serve 
 
 ## Project Preview
 
-![Project Setup](images/project_setup.jpg)
+![Project Setup](images/project_setup.jpeg)
 
 ### OLED Output
 
